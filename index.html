@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f4">
+  <meta name="description" content="Pesan kecil yang ingin tahu kabar dan keseharianmu.">
+  <title>Sedikit Tentang Harimu ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="topline">
+      <span class="tiny-heart" aria-hidden="true">♥</span>
+      <span>pesan kecil untukmu</span>
+      <span class="tiny-heart" aria-hidden="true">♥</span>
+    </div>
+
+    <div class="illustration" aria-hidden="true">
+      <span class="sparkle sparkle-left">✦</span>
+      <svg class="paper-plane" viewBox="0 0 64 64" focusable="false">
+        <path d="M58 6 7 27.5l19.5 8.4L35 55 58 6Z" fill="currentColor" />
+        <path d="M26.5 35.9 58 6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+      </svg>
+      <span class="sparkle sparkle-right">✦</span>
+    </div>
+
+    <p class="eyebrow">hai, kamu yang lagi baca ini</p>
+    <h1>Boleh cerita<br>tentang harimu?</h1>
+    <p class="intro">Aku cuma ingin tahu kabarmu. Semoga hari ini ada hal kecil yang bikin kamu tersenyum ♡</p>
+
+    <form id="daily-checkin">
+      <label for="name">Namamu siapa, sih?</label>
+      <input id="name" name="name" type="text" placeholder="Biar aku tahu harus manggil siapa..." autocomplete="given-name" required>
+
+      <label for="mood">Hari ini kamu gimana?</label>
+      <select id="mood" name="mood" required>
+        <option value="" disabled selected>Pilih yang paling menggambarkanmu</option>
+        <option value="senang">Lagi senang 😊</option>
+        <option value="biasa">Biasa saja 😌</option>
+        <option value="lelah">Sedikit capek 🥺</option>
+        <option value="sedih">Lagi kurang baik 💗</option>
+      </select>
+
+      <label for="day">Seharian tadi ngapain aja?</label>
+      <textarea id="day" name="day" rows="3" placeholder="Cerita sedikit juga boleh..." required></textarea>
+
+      <button type="submit">Kirim cerita <span aria-hidden="true">♡</span></button>
+    </form>
+
+    <section id="reply" class="reply" aria-live="polite" hidden>
+      <span class="reply-heart" aria-hidden="true">♡</span>
+      <h2 id="reply-title"></h2>
+      <p id="reply-message"></p>
+      <button id="again" class="again-button" type="button">Cerita lagi</button>
+    </section>
+
+    <div class="card-footer">
+      <span>dibuat dengan sedikit rasa kangen</span>
+      <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">
+        <span aria-hidden="true">♫</span> <span id="music-label">Putar musik</span>
+      </button>
+    </div>
+  </main>
+
+  <audio id="background-music" src="music/pecelele.mp3" autoplay preload="auto" loop></audio>
+  <script src="style.js"></script>
+</body>
+</html>
